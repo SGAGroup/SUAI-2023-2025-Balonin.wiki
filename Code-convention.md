@@ -1,5 +1,3 @@
-# Repo for Balonin Metro Station
-
 ## Code convention
 
 1) When summoning new geometry - name it **geo** (always)
