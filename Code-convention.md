@@ -1,7 +1,7 @@
 # Naming
 
 ### Function for spawning objects - name it _Draw[Name]_
-(PascalCase) Balonin is sad when we called them other names. Don't get Balonin sad 😎.
+(PascalCase) Balonin is sad when we're calling them other names. Don't get Balonin sad 😎.
 ```js
 function DrawTrain()
 ```
