@@ -1,6 +1,7 @@
 # Naming
 
-### Function - name it Draw[Name] (PascalCase)
+### Function - name it _Draw[Name]_
+(PascalCase)
 ```js
 function DrawTrain()
 ```
