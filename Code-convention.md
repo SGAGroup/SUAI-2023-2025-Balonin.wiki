@@ -20,3 +20,19 @@ It should end with **mat**, for ex: col**mat**.
 ```js
 colmat = new THREE.MeshStandardMaterial({color:0x000000,roughness:1});
 ```
+
+4) Don't add tabulation in functions
+```js
+function lol()
+{
+var yes = new THREE.Group();
+}
+```
+You can apply tabulation - when balon file is small, but for bigger projects - it's cringe
+
+5) Add one tabulation to arleady defined things:
+```js
+var defined = new THREE.Group();
+    defined.position.x = 1;
+```
+It increases code readability without adding spaces/comments/etc
