@@ -57,6 +57,20 @@ var lol = new THREE.BoxGeometry(2,2,2);
     lol.setActive(false);
 ```
 
+# Use .set and .x/.y/.z for their own goals
+```js
+goal.position.set(0,0,1); - BAD
+
+goal.position.z = 1; - GOOD
+```
+```js
+goal.position.x = 1; - BAD
+goal.position.z = 1;
+
+goal.position.set(1,0,1); - GOOD
+```
+
+
 # Comments
 Try to get rid of comments - your code ideally should be readable without them
 
