@@ -82,6 +82,9 @@ object.scale.set(0.95, 0.25, 0.35); - If you like perfectionism
 ----
 object.scale.set(1, 0.3, 0.4); -  IDEAL
 //To do this - you need to check if your object moved within acceptable range
+----
+object.scale.set(1,0.3,0.4); - BEYOND IDEAL
+//This looks good when numbers aren't fractional, but it is acceptable to remove space even if they are so.
 ```
 
 # Comments
