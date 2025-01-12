@@ -70,6 +70,19 @@ goal.position.z = 1;
 goal.position.set(1,0,1); - GOOD
 ```
 
+# Round up numbers
+```js
+object.scale.set(0.9545, 0.2456, 0.3567); - BAD
+----
+object.scale.set(0.95, 0.24, 0.35); - BETTER
+//It won't even move an inch
+----
+object.scale.set(0.95, 0.25, 0.35); - If you like perfectionism
+//You can stop here
+----
+object.scale.set(1, 0.3, 0.4); -  IDEAL
+//To do this - you need to check if your object moved within acceptable range
+```
 
 # Comments
 Try to get rid of comments - your code ideally should be readable without them
