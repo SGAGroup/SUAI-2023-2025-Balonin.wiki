@@ -1,13 +1,11 @@
-## Code convention
-
-1) When summoning new geometry - name it **geo** (always)
+### 1) When summoning new geometry - name it **geo** (always)
 ```js
 var geo = new THREE.BoxGeometry(2, 2, 2);
 var cube = new THREE.Mesh(geo, Blue_PictureMaterial);
 ```
 And try to reuse it as much as possible. Makes less lines and better code readability
 
-2) Same with local materials - name it **mat** (not always)
+### 2) Same with local materials - name it **mat** (not always)
 ```js
 var mat = new THREE.MeshStandardMaterial({color:0x000000});
 var cube = new THREE.Mesh(geo, mat);
