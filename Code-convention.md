@@ -1,3 +1,7 @@
+# Naming
+yes
+
+
 ### 1) When summoning new geometry - name it **geo** (always)
 And try to reuse it as much as possible. Makes less lines and better code readability
 ```js
