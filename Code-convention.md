@@ -88,7 +88,7 @@ object.scale.set(1,0.3,0.4); - BEYOND IDEAL
 ```
 
 # Comments
-Try to get rid of comments - your code ideally should be readable without them
+Short and simple
 
 
 # Adjustment (ЮСТИРОВКА)
