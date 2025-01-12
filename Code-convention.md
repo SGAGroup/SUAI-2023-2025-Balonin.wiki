@@ -27,6 +27,16 @@ It should end with **mat**, for ex: col**mat**.
 colmat = new THREE.MeshStandardMaterial({color:0x000000,roughness:1});
 ```
 
+### Shorter names - better
+But not too short - it should be understandable
+For ex: _wheel_ is shorter than _koleso_ by one letter but nevertheless use the shortest
+```js
+var wheel = new THREE.BoxGeometry(2,2,2);
+    wheel.scale.set(W,W,W); //THIS IS GOOD
+var koleso = new THREE.BoxGeometry(2,2,2);
+    koleso.scale.set(W,W,W);
+```
+
 # Spaces/Tabulations/Other
 
 ### Don't add tabulation in functions
@@ -46,6 +56,10 @@ var defined = new THREE.Group();
 var lol = new THREE.BoxGeometry(2,2,2);
     lol.setActive(false);
 ```
+
+# Comments
+Try to get rid of comments - your code ideally should be readable without them
+
 
 # Adjustment (ЮСТИРОВКА)
 ## Don't forget about it
