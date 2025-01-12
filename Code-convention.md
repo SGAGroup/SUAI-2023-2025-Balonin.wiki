@@ -1,41 +1,48 @@
 # Naming
-yes
 
+### Function - name it Draw[Name] (PascalCase)
+```js
+function DrawTrain()
+```
 
-### 1) When summoning new geometry - name it **geo** (always)
+### New geometry - name it **geo** (always)
 And try to reuse it as much as possible. Makes less lines and better code readability
 ```js
 var geo = new THREE.BoxGeometry(2, 2, 2);
 var cube = new THREE.Mesh(geo, Blue_PictureMaterial);
 ```
 
-### 2) Same with local materials - name it **mat** (not always)
+### Local materials - name it **mat** (not always)
 Also try to reuse it
 ```js
 var mat = new THREE.MeshStandardMaterial({color:0x000000});
 var cube = new THREE.Mesh(geo, mat);
 ```
 
-### 3) If material will be used elsewhere - put it globally in *SetColorStuff()*
+### If material will be used elsewhere - put it globally in *SetColorStuff()*
 It should end with **mat**, for ex: col**mat**.
 ***ALWAYS*** set *roughness* to 1 (but sometimes you actually need to change it back to 0)
 ```js
 colmat = new THREE.MeshStandardMaterial({color:0x000000,roughness:1});
 ```
 
-### 4) Don't add tabulation in functions
+# Spaces/Tabulations/Other
+
+### Don't add tabulation in functions
 You can apply tabulation - when balon file is small, but for bigger projects - it's cringe
 ```js
-function lol()
+function DrawwLol()
 {
 var yes = new THREE.Group();
 }
 ```
 
-### 5) Add one tabulation to arleady defined things
+### One tabulation to arleady defined things
 It increases code readability without adding spaces/comments/etc
 ```js
 var defined = new THREE.Group();
     defined.position.x = 1;
+var lol = new THREE.BoxGeometry(2,2,2);
+    lol.setActive(false);
 ```
 
