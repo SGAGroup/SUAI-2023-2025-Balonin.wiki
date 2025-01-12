@@ -12,14 +12,14 @@ var cube = new THREE.Mesh(geo, mat);
 ```
 Also try to reuse it.
 
-3) If material will be used elsewhere - put it globally in *SetColorStuff()*
+### 3) If material will be used elsewhere - put it globally in *SetColorStuff()*
 It should end with **mat**, for ex: col**mat**.
 ***ALWAYS*** set *roughness* to 1 (but sometimes you actually need to change it back to 0)
 ```js
 colmat = new THREE.MeshStandardMaterial({color:0x000000,roughness:1});
 ```
 
-4) Don't add tabulation in functions
+### 4) Don't add tabulation in functions
 ```js
 function lol()
 {
@@ -28,7 +28,7 @@ var yes = new THREE.Group();
 ```
 You can apply tabulation - when balon file is small, but for bigger projects - it's cringe
 
-5) Add one tabulation to arleady defined things:
+### 5) Add one tabulation to arleady defined things:
 ```js
 var defined = new THREE.Group();
     defined.position.x = 1;
